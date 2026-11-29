@@ -6,8 +6,8 @@ inherit bash-completion-r1 cargo
 
 DESCRIPTION="A search tool that combines the usability of ag with the raw speed of grep"
 HOMEPAGE="https://github.com/BurntSushi/ripgrep"
-SRC_URI="https://github.com/BurntSushi/ripgrep/tarball/e89fff89ac9af12e8d4ce9d5fd07beb408ca730f -> ripgrep-15.2.0-e89fff8.tar.gz
-https://direct.funtoo.org/f4/f1/9e/f4f19eeff70f66b007cb89d3ce4b053195e8d9b89d6b64fce0e6f3a4558b9926bd81e517421dcede9eaa5caab2ba27cd531184a51ed324b3b418591750a044b7 -> ripgrep-15.2.0-funtoo-crates-bundle-b75405efe059b46ab03ab8a346d44b302918523c37be62d46427a7bbc8d8b3134c1a668fa5aaf159839131b8c813e521648fb8651b4be757703130242536ff24.tar.gz"
+SRC_URI="https://github.com/BurntSushi/ripgrep/tarball/669cb4c755db20b26c3af3d923c042ae224c7496 -> ripgrep-16.0.0-669cb4c.tar.gz
+https://direct.funtoo.org/f5/fa/41/f5fa419e8af7aca20c97621d0cd171d640df05af4db98db8e4f1f8f01b7db76935e98c50d27fa8fc0a0ae7242e4fd7a33e78872fdc49cdd2237b7cf5b8f33603 -> ripgrep-16.0.0-funtoo-crates-bundle-fb4765b353fc2d9009dedd05a2a84f43aee16fdc9174d5b2371c4ee503362b30361b3d6d854a1854671ce512d39caf4ac4ebb0ec16f39211bcaf57c59bcd1727.tar.gz"
 
 LICENSE="Apache-2.0 Boost-1.0 BSD BSD-2 CC0-1.0 ISC LGPL-3+ MIT Apache-2.0 Unlicense ZLIB"
 SLOT="0"
