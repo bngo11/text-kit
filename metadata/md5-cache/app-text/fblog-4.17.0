@@ -8,5 +8,5 @@ KEYWORDS=*
 LICENSE=Apache-2.0 Boost-1.0 BSD BSD-2 CC0-1.0 ISC LGPL-3+ MIT Apache-2.0 Unlicense WTFPL-2 ZLIB
 SLOT=0
 SRC_URI=https://github.com/brocode/fblog/tarball/04c8984abf2d1081f8a17733f0b5a14460f578a8 -> fblog-4.17.0-04c8984.tar.gz https://direct.funtoo.org/c1/77/46/c1774606a9fa2971eba01c51ecdcebc538430fe4035c55a6683f13058cb4b4e0c509ea793cb2c12b828f76fa8ffeb837f4f2753dea1e3fe38617f5dbb3f1e6e8 -> fblog-4.17.0-funtoo-crates-bundle-24d42fa2be1a41f8aff21926291d2c8819083cf1f950a7d15a7c697491ba69a172f9db89e2ae7bba27e152c9055fbb7c950ee237be4f0e6ef6804ca3dcf495b5.tar.gz
-_eclasses_=cargo	efbabe860fd8ff237c72b2fe1c348f67	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_eclasses_=cargo	a3e90d3e6ca8541d967cff212149cffc	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
 _md5_=68b6a6de7737e0b2886bff650f02dabb
