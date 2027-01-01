@@ -1,0 +1,14 @@
+BDEPEND=virtual/pkgconfig
+DEFINED_PHASES=compile install prepare
+DEPEND=dev-lang/lua:0= dev-libs/boost
+DESCRIPTION=Converts source code to formatted text (HTML, LaTeX, etc.) with syntax highlight
+EAPI=8
+HOMEPAGE=http://andre-simon.de/ https://gitlab.com/saalen/highlight
+IUSE=examples
+KEYWORDS=*
+LICENSE=GPL-3
+RDEPEND=dev-lang/lua:0=
+SLOT=0
+SRC_URI=https://gitlab.com/saalen/highlight/-/archive/v4.23/highlight-v4.23.tar.bz2 -> highlight-v4.23.tar.bz2
+_eclasses_=multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=78c60b3a1e81a25e3e81f4aa3147827e

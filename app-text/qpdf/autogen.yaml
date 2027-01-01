@@ -1,0 +1,9 @@
+qpdf_rule:
+  generator: github-1
+  packages:
+    - qpdf:
+        github:
+          user: qpdf
+          repo: qpdf
+          query: releases
+          tarball: qpdf-{version}.tar.gz

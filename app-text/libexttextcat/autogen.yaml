@@ -1,0 +1,9 @@
+libexttextcat_rule:
+  generator: github-1
+  packages:
+    - libexttextcat:
+        github:
+          user: LibreOffice
+          repo: libexttextcat
+          query: tags
+          select: '^v\d+\.\d+\.\d+$'

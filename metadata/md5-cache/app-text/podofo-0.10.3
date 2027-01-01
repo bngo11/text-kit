@@ -1,15 +1,3 @@
-BDEPEND=virtual/pkgconfig test? ( fontconfig? ( media-fonts/liberation-fonts ) ) dev-util/ninja dev-util/cmake
-DEFINED_PHASES=compile configure install prepare test
-DEPEND=idn? ( net-dns/libidn:= ) dev-libs/openssl:= fontconfig? ( media-libs/fontconfig:= ) media-libs/freetype:2= jpeg? ( media-libs/libjpeg-turbo:= ) png? ( media-libs/libpng:= ) dev-libs/libxml2 tiff? ( media-libs/tiff:= ) sys-libs/zlib:=
-DESCRIPTION=PoDoFo is a C++ library to work with the PDF file format
-EAPI=7
-HOMEPAGE=https://github.com/podofo/podofo
-IUSE=idn jpeg tiff png fontconfig test tools
-KEYWORDS=*
-LICENSE=LGPL-2+ tools? ( GPL-2+ )
-RDEPEND=idn? ( net-dns/libidn:= ) dev-libs/openssl:= fontconfig? ( media-libs/fontconfig:= ) media-libs/freetype:2= jpeg? ( media-libs/libjpeg-turbo:= ) png? ( media-libs/libpng:= ) dev-libs/libxml2 tiff? ( media-libs/tiff:= ) sys-libs/zlib:=
-RESTRICT=!test? ( test )
-SLOT=0
-SRC_URI=https://github.com/podofo/podofo/archive/refs/tags/0.10.3.tar.gz -> podofo-0.10.3.tar.gz test? ( https://github.com/podofo/podofo-resources/archive/4afe5c3fdb543a4347681b2e52252f1b10f12f24.tar.gz -> podofo-0.10.1-test-resources.tar.gz )
-_eclasses_=cmake	842e41478578690cb4b035483e89a615	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	3c9ca3fcf7c239db0c2d770ade8609ad	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
-_md5_=b1a26894ea06824ed875c3c083dbff61
+DEFINED_PHASES=-
+EAPI=0
+_md5_=d41d8cd98f00b204e9800998ecf8427e

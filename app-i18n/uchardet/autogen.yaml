@@ -1,0 +1,6 @@
+uchardet_rule:
+  generator: gnu-1
+  packages:
+    - uchardet:
+        base_url: https://www.freedesktop.org/software/uchardet/releases/
+        compression: xz

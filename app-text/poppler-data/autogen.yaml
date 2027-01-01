@@ -1,0 +1,6 @@
+poppler_data_rule:
+  generator: gnu-1
+  packages:
+    - poppler-data:
+        base_url: https://poppler.freedesktop.org/
+        compression: gz

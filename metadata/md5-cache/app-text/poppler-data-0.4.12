@@ -1,0 +1,9 @@
+DEFINED_PHASES=install
+DESCRIPTION=Data files for poppler to support uncommon encodings without xpdfrc
+EAPI=8
+HOMEPAGE=https://poppler.freedesktop.org/
+KEYWORDS=*
+LICENSE=BSD GPL-2 MIT
+SLOT=0
+SRC_URI=https://poppler.freedesktop.org/poppler-data-0.4.12.tar.gz -> poppler-data-0.4.12.tar.gz
+_md5_=919616188c09253e00b0339ef5446076
